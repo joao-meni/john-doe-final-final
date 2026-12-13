@@ -1,0 +1,430 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+html{
+    background: #2B2C2C;
+}
+
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.maxw {
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container{
+    margin-left: 135px;
+    margin-right: 135px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+p{
+    color: #9F9F9F;
+font-family: Poppins;
+font-size: 16px;
+font-style: normal;
+ 
+}
+
+h1{
+color: #CCC;
+font-family: Poppins;
+font-size: 40px;
+font-style: normal;
+}
+
+nav{
+    display:flex;
+    gap: 42px;
+    margin-top: 36px;
+}
+
+.imgj{
+    margin-top: 26px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+nav  a{
+    color: #FFF;
+text-shadow: black;
+font-family: Poppins;
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: 50px; 
+letter-spacing: 0.168px;
+}
+
+
+
+
+.left-txt1  h4 {
+color: #CCC;
+font-family: Poppins;
+font-size: 23px;
+font-style: normal;
+font-weight: 500;
+line-height: 35px; /* 152.174% */
+
+}
+ 
+
+.left-txt1  h1 {
+color: #FFF;
+font-family: Poppins;
+font-size: 60px;
+font-style: normal;
+font-weight: 600;
+line-height: 90px; /* 150% */
+letter-spacing: 0.72px;
+text-decoration: none;
+}
+
+
+.left-txt1  h6 {
+color: #FFF;
+font-family: Poppins;
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: 30px; /* 214.286% */
+letter-spacing: 1.05px;
+
+}
+
+span{
+    color: #FEB633;
+font-family: Poppins;
+font-size: 60px;
+font-style: normal;
+font-weight: 600;
+line-height: 90px;
+letter-spacing: 0.72px;
+}
+
+.pic{
+    width: 670px;
+height: 634.456px;
+margin-left: 95px;
+margin-top: 37px;
+}
+
+.btn1{
+    
+padding: 15px 70px 15px 70px;
+border-radius: 4px;
+border: 2px solid #FEB633;
+color: #FEB633;
+margin-top: 45px;
+display:inline-block;
+font-family: Poppins;
+font-size: 20px;
+font-style: normal;
+font-weight: 500;
+line-height: 35px; /* 175% */
+}
+
+
+
+
+.imgd {
+ background: url(/assets/img/hero-shapes.png) #2B2C2C 50% / cover no-repeat;
+  width: 427px;
+  height: 265px;
+  text-align: center;
+  margin-top: 120px;
+  margin-bottom: 310px;
+}
+.right{
+    margin-top: 120px;
+    margin-bottom: 270px;
+}
+.imgd h1{
+    padding: 132px 134px 0px 75px;
+    text-align: left;
+}
+
+.imgd .crta {
+  margin-left: 75px;
+ 
+}
+
+
+.txt-2{
+height: auto;
+width: 600px;
+
+}
+
+
+.btn2{
+
+padding: 15px 40px 15px 40px;
+border-radius: 4px;
+border: 2px solid #FEB633;
+background: #FEB633;
+color: #FFF;
+font-family: Poppins;
+font-size: 20px;
+font-style: normal;
+font-weight: 500;
+}
+
+.btn3{
+
+padding: 15px 40px 15px 40px;
+border-radius: 4px;
+border: 2px solid #FEB633;
+color: #FEB633;
+display: inline-block;
+color: #FEB633;
+font-family: Poppins;
+font-size: 20px;
+font-style: normal;
+font-weight: 500;
+}
+
+.btn-holder{
+display: flex;
+gap: 30px;
+margin-top: 44px;
+
+}
+
+
+.pg2 .flex.maxw {
+  align-items: flex-start;
+}
+
+
+
+.top-txt3{
+    display: block;
+    text-align: center;
+
+}
+
+.top-txt3 .intro{
+   text-align: center;
+   margin-top: 35px ;
+}
+
+
+.rectangle {
+  width: 570px;
+  height: 315px;
+  border-radius: 10px;
+  padding-left: 80px;
+  padding-right: 80px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  box-sizing: border-box;
+  
+}
+
+.rectangle h4 {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 14px;
+    margin-top: 20px;
+}
+.rectangle p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 25px;
+    margin: 0;
+}
+
+.conrec {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 70px;
+    margin-bottom: 140px;
+}
+
+.mt{
+    margin-top: 106px;
+}
+
+.blue{
+border-radius: 10px;
+background: #24B0FE;
+}
+
+.pink{
+border-radius: 10px;
+background: rgba(214, 54, 208, 0.99);
+}
+
+.yellow{
+border-radius: 10px;
+background: rgba(254, 187, 36, 0.99);
+}
+
+.green{
+border-radius: 10px;
+background: rgba(2, 204, 71, 0.99);
+}
+
+
+
+
+.top-txt4{
+    display: block;
+    text-align: center;
+    text-align: center;
+  margin-top: 120px;
+  text-decoration: underline white 2px; 
+  font-weight: 700;
+  
+}
+
+
+
+.right-txt4 form {
+  display: flex;
+  flex-direction: column;
+}
+
+.right-txt4 label {
+  color: #777777;
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  display: block;
+ font-family: 'Poppins';
+}
+
+
+.right-txt4 input {
+  width: 100%;
+  height: 60px;
+  background: #363737;
+  border: none;
+  outline: none;
+  padding: 18px 20px 19px 25px;
+  box-sizing: border-box;
+  font-family: 'Poppins';
+  font-size: 15px;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+
+.dvafoma {
+  display: flex;
+  gap: 30px;
+}
+
+.dvafoma label {
+  width: 370px;
+  margin-right :10px ;
+  
+}
+
+::placeholder{
+    text-decoration: underline;
+    padding-top: 18px;
+    padding-left: 25px;
+   padding-bottom: auto;
+   
+}
+
+#name{
+    width: 770px;
+}
+
+
+label{
+    text-decoration: underline;
+}
+
+.dvafoma input {
+  width: 360px;
+  height: 60px;
+}
+
+#message {
+  height: 235px;
+  width: 770px;
+  padding-top: 24px;
+  padding-left: 25px;
+  text-align: start;
+  box-sizing: border-box;
+
+}
+
+
+.pg4 .flex.maxw {
+  align-items: flex-start;
+}
+
+.left-txt4 p{
+color: #727B86;
+font-family: Poppins;
+font-size: 18px;
+text-decoration: underline;
+margin-top: 35px;
+
+}
+
+.left-txt4 h4{
+color: #CCC;
+font-family: Poppins;
+font-size: 20px;
+text-decoration: underline;
+margin-top: 35px;
+margin-bottom: 30px;
+font-weight: 400;
+}
+
+
+.btn4{
+    
+padding: 20px 44px 20px 44px;
+border-radius: 4px;
+border: 2px solid #FEB633;
+background: #FEB633;
+margin-top: 40px;
+font-size: 12px;
+color: #FFF;
+text-decoration: underline;
+margin-bottom: 130px;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 299px;
+  padding-bottom: 446px;
+}
+
+.crta {
+    width: 100px;
+    height: 4px;
+    background-color: #FEB633;
+    margin: 10px auto 0;
+}
